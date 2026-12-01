@@ -1,6 +1,6 @@
 cask "archipel" do
-  version "0.1.0-alpha.14"
-  sha256 "6233d450a1e49f3c1f9fbb0e8057e610cebbd39822c6e2dfb9a12881315a5488"
+  version "0.1.0-alpha.15"
+  sha256 "52648d452b6c27cf15f130b1da404c28389d511f97af8008d9ee9ecb549a0c3b"
 
   url "https://github.com/robertjndw/archipel/releases/download/v#{version}/Archipel-#{version}.dmg"
   name "Archipel"
