@@ -1,6 +1,6 @@
 cask "memoir" do
-  version "0.1.0-alpha.8"
-  sha256 "3477d149fc7024ae749b4430300d3f652eb1be4cecbbad55a8e5361dbbe900dd"
+  version "0.1.0-alpha.9"
+  sha256 "4c633a3bc4b20bebb8f1fdc07c5e445f85408cab29535a30509a917bf71e77e9"
 
   url "https://github.com/robertjndw/memoir/releases/download/v#{version}/Memoir-#{version}.dmg"
   name "Memoir"
